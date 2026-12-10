@@ -1,0 +1,12 @@
+﻿{
+    "currency": "EGP",
+    "base_fare": 15.0,
+    "cost_per_km": 8.0,
+    "cost_per_minute": 0.5,
+    "minimum_fare": 25.0,
+    "surge_multiplier": 1.0,
+    "pricing_model": "prototype_estimation_v1",
+    "pricing_status": "ILLUSTRATIVE_ASSUMPTIONS",
+    "includes_live_traffic": false,
+    "includes_pickup_dropoff_connectors": false
+}
